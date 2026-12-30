@@ -1,16 +1,16 @@
 :root {
-    --border-color: #5ef6fb;
+    --border-color: #FF0000;
     --header-color: white;
     --header-font-family: "UI-Light", Arial, Helvetica, sans-serif;
     --header-text-shadow: 0 0 10px black;
-    --header-background-color: #2cc4b8;
+    --header-background-color: #830421;
     --info-font-family: "UI-Bold", Arial, Helvetica, sans-serif;
     --team-color: white;
     --team-text-shadow: 0 0 10px black;
-    --team-background-color: #2cc4b8;
+    --team-background-color: #830421;
     --kill-color: white;
     --kill-text-shadow: 0 0 10px black;
-    --kill-background-color: #015557;
+    --kill-background-color: #AA0000;
     --font: Norwester;
   }
   
